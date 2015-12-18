@@ -42,7 +42,6 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 - [AuditLog plugin](https://github.com/jippi/cakephp-audit-log) - Records changes made to an object during CRUD operations.
 - [DatabaseLog plugin](https://github.com/dereuromark/CakePHP-DatabaseLog) - Logging to the DB instead of filesystem.
 - [Monolog plugin](https://github.com/jadb/cakephp-monolog) - Use the comprehensive logger capabilities of Monolog.
-- [Tools:WhoDidIt](https://github.com/dereuromark/cakephp-tools) - Containing WhoDidIt behavior to record changes made to an object during CRUD operations.
 
 **E-commerce:**
 - [Cart plugin](https://github.com/burzum/cakephp-cart-plugin) - A shopping cart plugin.
