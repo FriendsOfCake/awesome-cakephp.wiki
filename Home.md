@@ -7,9 +7,6 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 **Skeleton:**
 - [Bake template "setup"](https://github.com/dereuromark/cakephp-setup/tree/2.x/Console/Templates/setup) - An example template on how customization of bake templates is possible.
 
-**Environment:**
-- [Setup plugin](https://github.com/dereuromark/cakephp-setup) - Plugin to handle very basic environments.
-
 **Debugging:**
 - [ClearCache plugin](https://github.com/ceeram/clear_cache) - For easily clearing the app cache(s).
 - [GraphVizModels plugin](https://github.com/mamchenkov/CakePHP-GraphViz-Models) - Display your model relations graphically.
