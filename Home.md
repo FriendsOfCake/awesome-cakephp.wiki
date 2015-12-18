@@ -2,7 +2,7 @@ Welcome to the awesome-cakephp wiki!
 
 ## Plugins not yet upgraded from 2.x to 3.x
 
-Use these plugins for inspiration or upgrade them so they can be added to the main awesome list :)
+Use these plugins for inspiration or upgrade them so they can be added to the awesome list :)
 
 **Skeleton:**
 - [Bake template "setup"](https://github.com/dereuromark/cakephp-setup/tree/2.x/Console/Templates/setup) - An example template on how customization of bake templates is possible.
