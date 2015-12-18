@@ -8,7 +8,6 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 - [Bake template "setup"](https://github.com/dereuromark/cakephp-setup/tree/2.x/Console/Templates/setup) - An example template on how customization of bake templates is possible.
 
 **Environment:**
-- [Enviroments plugin](https://github.com/josegonzalez/cakephp-environments) - Plugin to handle enviroments.
 - [Setup plugin](https://github.com/dereuromark/cakephp-setup) - Plugin to handle very basic environments.
 
 **Debugging:**
