@@ -134,8 +134,3 @@ Filtering and Validation:
 - [CakePHP 2 Application Cookbook](http://www.packtpub.com/web-development/cakephp-2-application-cookbook) - CakePHP 2.x book by two core developers.
 - [Instant Starter](http://www.amazon.com/Instant-CakePHP-Starter-Robert-Henderson-ebook/dp/B00CITNQP2/) - CakePHP2.x book (not for total PHP beginners).
 - [Rapid Application Development with CakePHP 2](http://josediazgonzalez.com/cakephp-book/) - CakePHP 2.x book by CakePHP Core Developer @josegonzalez.
-
-## Interesting CakePHP logs 
-From [irc.cakephp.org](http://irc.cakephp.org/)
-
-- [CakePHP3 ORM](CakePHP3-ORM)
