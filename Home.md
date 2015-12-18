@@ -29,9 +29,6 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 **Dependency Injection:**
 - [CakeDependency plugin](https://github.com/jameswatts/cake-dependency) - Provides a dependency injection container and service registry/locator.
 
-**Security:**
-- [Saving model data and security](http://www.dereuromark.de/2010/09/21/saving-model-data-and-security/) - Information on what to be careful about in 2.x when using CRUD forms and saving data.
-
 **Code Analysis:**
 - [NewRelic plugin](https://github.com/jeremyharris/cakephp-newrelic) - Makes analyzing your CakePHP app in New Relic easier.
 
@@ -126,7 +123,8 @@ Filtering and Validation:
 **CMS and applications built on CakePHP:**
 - [Croogo](https://github.com/croogo/croogo) - Open source content management system.
 
-**CakePHP Books:**
+**CakePHP Books and Articles:**
 - [CakePHP 2 Application Cookbook](http://www.packtpub.com/web-development/cakephp-2-application-cookbook) - CakePHP 2.x book by two core developers.
 - [Instant Starter](http://www.amazon.com/Instant-CakePHP-Starter-Robert-Henderson-ebook/dp/B00CITNQP2/) - CakePHP2.x book (not for total PHP beginners).
 - [Rapid Application Development with CakePHP 2](http://josediazgonzalez.com/cakephp-book/) - CakePHP 2.x book by CakePHP Core Developer @josegonzalez.
+- [Saving model data and security](http://www.dereuromark.de/2010/09/21/saving-model-data-and-security/) - Blog post with information on what to be careful about in 2.x when using CRUD forms and saving data.
