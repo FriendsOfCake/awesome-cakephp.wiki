@@ -103,7 +103,7 @@ Filtering and Validation:
 
 **SEO:**
 - [Seo plugin](https://github.com/webtechnick/CakePHP-Seo-Plugin) - SEO plugin.
-- [Sitemap plugin](http://plugins.cakephp.org/p/1681-CakePHP-Sitemap) - Generates HTML and XML sitemaps for your CakePHP application.
+- [Sitemap plugin](https://github.com/loadsys/CakePHP-Sitemap) - Generates HTML and XML sitemaps for your CakePHP application.
 
 **Third Party APIs:**
 - [AmazonSdk plugin](https://github.com/mcallisto/cakephp-amazon-aws-sdk) - A plugin around PHP AWS SDK library.
