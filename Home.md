@@ -28,6 +28,7 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 **Debugging:**
 - [ClearCache plugin](https://github.com/ceeram/clear_cache) - For easily clearing the app cache(s).
 - [GraphVizModels plugin](https://github.com/mamchenkov/CakePHP-GraphViz-Models) - Display your model relations graphically.
+- [XHProf plugin](https://github.com/renan/CakePHP-XHProf) - Quickly enables XHProf profiling for your application.
 
 **Dependency Injection:**
 - [CakeDependency plugin](https://github.com/jameswatts/cake-dependency) - Provides a dependency injection container and service registry/locator.
