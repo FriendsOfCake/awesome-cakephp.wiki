@@ -95,7 +95,8 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 - [Tags plugin](https://github.com/CakeDC/tags) - Tagging records the easy way.
 
 **SEO:**
-- [Seo plugin](https://github.com/webtechnick/CakePHP-Seo-Plugin) - SEO plugin.
+- [Seo plugin](https://github.com/dereuromark/cakephp-seo) - SEO plugin.
+- [Seo plugin](https://github.com/webtechnick/CakePHP-Seo-Plugin) - SEO plugin alternative.
 - [Sitemap plugin](https://github.com/loadsys/CakePHP-Sitemap) - Generates HTML and XML sitemaps for your CakePHP application.
 
 **Skeleton:**
