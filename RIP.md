@@ -1,3 +1,4 @@
-Rest in piece - abandoned plugins
+Rest in peace - abandoned plugins.
 
--- [Blame plugin](https://github.com/ceeram/blame) - Plugin to update created_by and modified_by fields with logged in user id. [in favor of Muffin/Footprint]
+- [Blame plugin](https://github.com/ceeram/blame) - Plugin to update created_by and modified_by fields with logged in user id. [in favor of Muffin/Footprint]
+- [Js plugin] - A library containing JS helper and alike (extracted from CakePHP2.x core)
