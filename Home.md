@@ -54,9 +54,6 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 **Geolocation:**
 - [Geocoder plugin](https://github.com/martinbean/cakephp-geocoding-plugin) - A lightweight geocoding plugin.
 
-**I18n:**
-- [Localized plugin](https://github.com/cakephp/localized) - Localized validation and ready-to-use translation PO files.
-
 **Markup:**
 - [Decoda plugin](https://github.com/milesj/decoda) - A lightweight bbcode parser plugin.
 - [Markdown plugin](https://github.com/chronon/CakePHP-Markdown-Plugin) - A Markdown parser plugin.
