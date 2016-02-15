@@ -48,8 +48,7 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 - [Postmark plugin](https://github.com/maurymmarques/postmark-cakephp) - Makes email delivery using Postmark.
 
 **Filtering and Validation:**
-- [HtmlPurifier plugin](https://github.com/burzum/cakephp-html-purifier) - A standards compliant HTML filter.
-- [Tidy plugin](https://github.com/cikorka/CakePHP-HTML-Tidy-Plugin) - Validate and generate tided HTML output.
+- [Tidy plugin](https://github.com/cikorka/CakePHP-HTML-Tidy-Plugin) - Validate and generate tidyed HTML output.
 
 **Geolocation:**
 - [Geocoder plugin](https://github.com/martinbean/cakephp-geocoding-plugin) - A lightweight geocoding plugin.
@@ -58,9 +57,6 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 - [Decoda plugin](https://github.com/milesj/decoda) - A lightweight bbcode parser plugin.
 - [Markdown plugin](https://github.com/chronon/CakePHP-Markdown-Plugin) - A Markdown parser plugin.
 - [MarkupParsers plugin](https://github.com/CakeDC/markup_parsers) - A collection of parsers.
-
-**Migration:**
-- [Upgrade plugin](https://github.com/dereuromark/cakephp-upgrade) - The most extensive 1.x=>2.x and partly =>3.x upgrade shells.
 
 **Miscellaneous:**
 - [Dotcake](https://github.com/dotcake/dotcake) - Provides CakePHP project info for editor's cakephp plugins.
