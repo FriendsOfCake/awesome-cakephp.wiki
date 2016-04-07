@@ -93,7 +93,7 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 - [Sitemap plugin](https://github.com/loadsys/CakePHP-Sitemap) - Generates HTML and XML sitemaps for your CakePHP application.
 
 **Skeleton:**
-- [Bake template "setup"](https://github.com/dereuromark/cakephp-setup/tree/2.x/Console/Templates/setup) - An example template on how customization of bake templates is possible.
+- [~~Bake template "setup"~~](https://github.com/dereuromark/cakephp-setup/tree/2.x/Console/Templates/setup) - ~~An example template on how customization of bake templates is possible.~~ Somewhat available now via [Setup plugin theme](https://github.com/dereuromark/cakephp-setup/tree/master/src/Template/Bake).
 
 **Social:**
 - [Bookmark plugin](https://github.com/josegonzalez/cakephp-bookmark) - Creates links to popular bookmarking web-applications.
