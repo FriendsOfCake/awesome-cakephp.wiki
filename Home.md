@@ -26,7 +26,7 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 - [NewRelic plugin](https://github.com/jeremyharris/cakephp-newrelic) - Makes analyzing your CakePHP app in New Relic easier.
 
 **Debugging:**
-- [ClearCache plugin](https://github.com/ceeram/clear_cache) - For easily clearing the app cache(s).
+- [ClearCache plugin](https://github.com/ceeram/clear_cache) - For easily clearing the app cache(s). Mainly available via [Setup](https://github.com/dereuromark/cakephp-setup) plugin now.
 - [GraphVizModels plugin](https://github.com/mamchenkov/CakePHP-GraphViz-Models) - Display your model relations graphically.
 - [XHProf plugin](https://github.com/renan/CakePHP-XHProf) - Quickly enables XHProf profiling for your application.
 
