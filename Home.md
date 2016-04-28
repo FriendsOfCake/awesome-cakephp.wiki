@@ -64,6 +64,7 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 - [Jsonrpc plugin](https://github.com/jameswatts/cake-jsonrpc) - Provides server and client implementations of JSON-RPC.
 - [MaintenanceMode plugin](https://github.com/awebdeveloper/cakephp-maintenance-mode) - Show a custom template for all requests when in maintainance with optional IP whitelisting.
 - [StateMachine plugin](https://github.com/davidsteinsland/cakephp-state-machine) - State Machine Behavior.
+- [FeedbackIt plugin](https://github.com/stefanvangastel/CakePHP-FeedbackIt) - Provides slide-in feedback form incl. screenshot for visitors.
 
 **Navigation:**
 - [MenuBuilder plugin](https://github.com/torifat/cake-menu_builder) - A menu plugin.
