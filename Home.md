@@ -6,7 +6,6 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 
 **Auditing/logging:**
 - [AuditLog plugin](https://github.com/jippi/cakephp-audit-log) - Records changes made to an object during CRUD operations.
-- [DatabaseLog plugin](https://github.com/dereuromark/CakePHP-DatabaseLog) - Logging to the DB instead of filesystem. EDIT: Somewhat upgraded and usable now in 3.x!
 - [Monolog plugin](https://github.com/jadb/cakephp-monolog) - Use the comprehensive logger capabilities of Monolog.
 
 **Authentication and Authorization:**
@@ -22,11 +21,7 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 **CMS and applications built on CakePHP:**
 - [Croogo](https://github.com/croogo/croogo) - Open source content management system.
 
-**Code Analysis:**
-- [NewRelic plugin](https://github.com/jeremyharris/cakephp-newrelic) - Makes analyzing your CakePHP app in New Relic easier.
-
 **Debugging:**
-- [ClearCache plugin](https://github.com/ceeram/clear_cache) - For easily clearing the app cache(s). Mainly available via [Setup](https://github.com/dereuromark/cakephp-setup) plugin now.
 - [GraphVizModels plugin](https://github.com/mamchenkov/CakePHP-GraphViz-Models) - Display your model relations graphically. Upgraded for 3.x via [dereuromark/CakePHP-GraphViz-Models](https://github.com/dereuromark/CakePHP-GraphViz-Models).
 - [XHProf plugin](https://github.com/renan/CakePHP-XHProf) - Quickly enables XHProf profiling for your application. Somewhat available for 3.x [here](https://github.com/dereuromark/CakePHP-XHProf).
 
@@ -62,7 +57,6 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 - [Dotcake](https://github.com/dotcake/dotcake) - Provides CakePHP project info for editor's cakephp plugins.
 - [Ftp plugin](https://github.com/fotografde/cakephp-ftp) - FTP/SFTP plugin.
 - [Jsonrpc plugin](https://github.com/jameswatts/cake-jsonrpc) - Provides server and client implementations of JSON-RPC.
-- [MaintenanceMode plugin](https://github.com/awebdeveloper/cakephp-maintenance-mode) - Show a custom template for all requests when in maintainance with optional IP whitelisting.
 - [StateMachine plugin](https://github.com/davidsteinsland/cakephp-state-machine) - State Machine Behavior.
 - [FeedbackIt plugin](https://github.com/stefanvangastel/CakePHP-FeedbackIt) - Provides slide-in feedback form incl. screenshot for visitors.
 
@@ -94,9 +88,6 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 - [Seo plugin](https://github.com/webtechnick/CakePHP-Seo-Plugin) - SEO plugin alternative.
 - [Sitemap plugin](https://github.com/loadsys/CakePHP-Sitemap) - Generates HTML and XML sitemaps for your CakePHP application.
 
-**Skeleton:**
-- [~~Bake template "setup"~~](https://github.com/dereuromark/cakephp-setup/tree/2.x/Console/Templates/setup) - ~~An example template on how customization of bake templates is possible.~~ Somewhat available now via [Setup plugin theme](https://github.com/dereuromark/cakephp-setup/tree/master/src/Template/Bake).
-
 **Social:**
 - [Bookmark plugin](https://github.com/josegonzalez/cakephp-bookmark) - Creates links to popular bookmarking web-applications.
 - [Comments plugin](https://github.com/CakeDC/comments) - Allows users to comment records.
@@ -107,7 +98,6 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 - [Twitter plugin](https://github.com/mishudark/CakePHP-2.x-Twitter-Plugin) - A library to interface with Twitter and its OAuth workflow.
 
 **Templating:**
-- [BoostCake plugin](https://github.com/slywalker/cakephp-plugin-boost_cake) - A Twitter Bootstrap plugin.
 - [CakeFactory plugin](https://github.com/jameswatts/cake-factory) - A factory for the Cake Toolkit (CTK), which provides configurable objects.
 - [CML plugin](https://github.com/jameswatts/cake-markup-language) - Provides further abstraction of the View layer by replacing the procedural PHP code with an XML based markup.
 - [CTK plugin](https://github.com/jameswatts/cake-toolkit) - Allows views to be defined as a class.
