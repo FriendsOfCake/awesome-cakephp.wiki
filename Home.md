@@ -59,6 +59,7 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 - [Jsonrpc plugin](https://github.com/jameswatts/cake-jsonrpc) - Provides server and client implementations of JSON-RPC.
 - [StateMachine plugin](https://github.com/davidsteinsland/cakephp-state-machine) - State Machine Behavior.
 - [FeedbackIt plugin](https://github.com/stefanvangastel/CakePHP-FeedbackIt) - Provides slide-in feedback form incl. screenshot for visitors.
+- [Datatable plugin](https://github.com/cnizzardini/cakephp-datatable) - Datatables support.
 
 **Navigation:**
 - [MenuBuilder plugin](https://github.com/torifat/cake-menu_builder) - A menu plugin.
