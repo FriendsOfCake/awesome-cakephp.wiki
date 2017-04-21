@@ -1,5 +1,9 @@
 Welcome to the awesome-cakephp wiki!
 
+## Plugins waiting to be added
+
+- https://github.com/ypnos-web/cakephp-datatables
+
 ## Plugins not yet upgraded from 2.x to 3.x
 
 Use these plugins for inspiration or upgrade them so they can be added to the awesome list :)
