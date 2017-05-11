@@ -2,7 +2,14 @@ Welcome to the awesome-cakephp wiki!
 
 ## Plugins waiting to be added
 
+**Templating**
 - https://github.com/ypnos-web/cakephp-datatables
+
+
+**Debugging:**
+- [GraphVizModels plugin](https://github.com/mamchenkov/CakePHP-GraphViz-Models) - Display your model relations graphically. Upgraded for 3.x via [dereuromark/CakePHP-GraphViz-Models](https://github.com/dereuromark/CakePHP-GraphViz-Models).
+- [XHProf plugin](https://github.com/renan/CakePHP-XHProf) - Quickly enables XHProf profiling for your application. Somewhat available for 3.x [here](https://github.com/dereuromark/CakePHP-XHProf).
+
 
 ## Plugins not yet upgraded from 2.x to 3.x
 
@@ -24,10 +31,6 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 
 **CMS and applications built on CakePHP:**
 - [Croogo](https://github.com/croogo/croogo) - Open source content management system.
-
-**Debugging:**
-- [GraphVizModels plugin](https://github.com/mamchenkov/CakePHP-GraphViz-Models) - Display your model relations graphically. Upgraded for 3.x via [dereuromark/CakePHP-GraphViz-Models](https://github.com/dereuromark/CakePHP-GraphViz-Models).
-- [XHProf plugin](https://github.com/renan/CakePHP-XHProf) - Quickly enables XHProf profiling for your application. Somewhat available for 3.x [here](https://github.com/dereuromark/CakePHP-XHProf).
 
 **Dependency Injection:**
 - [CakeDependency plugin](https://github.com/jameswatts/cake-dependency) - Provides a dependency injection container and service registry/locator.
