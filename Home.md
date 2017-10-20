@@ -4,7 +4,7 @@ Welcome to the awesome-cakephp wiki!
 
 **Templating**
 - https://github.com/ypnos-web/cakephp-datatables
-
+- https://github.com/paulredmond/chosen-cakephp/
 
 **Debugging:**
 - [GraphVizModels plugin](https://github.com/mamchenkov/CakePHP-GraphViz-Models) - Display your model relations graphically. Upgraded for 3.x via [dereuromark/CakePHP-GraphViz-Models](https://github.com/dereuromark/CakePHP-GraphViz-Models).
