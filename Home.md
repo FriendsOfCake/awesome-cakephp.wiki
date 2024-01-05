@@ -65,8 +65,6 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 - [Dotcake](https://github.com/dotcake/dotcake) - Provides CakePHP project info for editor's cakephp plugins.
 - [Ftp plugin](https://github.com/fotografde/cakephp-ftp) - FTP/SFTP plugin.
 - [Jsonrpc plugin](https://github.com/jameswatts/cake-jsonrpc) - Provides server and client implementations of JSON-RPC.
-- [StateMachine plugin](https://github.com/davidsteinsland/cakephp-state-machine) - State Machine Behavior.
-- [FeedbackIt plugin](https://github.com/stefanvangastel/CakePHP-FeedbackIt) - Provides slide-in feedback form incl. screenshot for visitors.
 - [Datatable plugin](https://github.com/cnizzardini/cakephp-datatable) - Datatables support.
 
 **Navigation:**
@@ -90,7 +88,6 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 
 **Search:**
 - [OpenSearch plugin](https://github.com/dereuromark/cakephp-opensearch) - For creating installable search plugins for IE, Firefox and Chrome.
-- [Tags plugin](https://github.com/CakeDC/tags) - Tagging records the easy way.
 
 **SEO:**
 - [Seo plugin](https://github.com/dereuromark/cakephp-seo) - SEO plugin.
@@ -115,7 +112,6 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 
 **Third Party APIs:**
 - [SMSFly plugin](https://github.com/imsamurai/cakephp-sms-fly-datasource) - Data source for sending SMS via sms-fly.
-- [Twitter plugin](https://github.com/mishudark/CakePHP-2.x-Twitter-Plugin) - A library to interface with Twitter and its OAuth workflow.
 
 ## Other resources not yet upgraded from 2.x to 3.x
 
