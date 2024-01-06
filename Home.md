@@ -32,9 +32,6 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 **CMS and applications built on CakePHP:**
 - [Croogo](https://github.com/croogo/croogo) - Open source content management system.
 
-**Dependency Injection:**
-- [CakeDependency plugin](https://github.com/jameswatts/cake-dependency) - Provides a dependency injection container and service registry/locator.
-
 **E-commerce:**
 - [Cart plugin](https://github.com/burzum/cakephp-cart-plugin) - A shopping cart plugin.
 - [Payments plugin](https://github.com/burzum/cakephp-payments-plugin) - Generic Payment Interface.
