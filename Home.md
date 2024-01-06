@@ -17,7 +17,6 @@ Welcome to the awesome-cakephp wiki!
 Use these plugins for inspiration or upgrade them so they can be added to the awesome list :)
 
 **Auditing/logging:**
-- [AuditLog plugin](https://github.com/jippi/cakephp-audit-log) - Records changes made to an object during CRUD operations.
 - [Monolog plugin](https://github.com/jadb/cakephp-monolog) - Use the comprehensive logger capabilities of Monolog.
 
 **Authentication and Authorization:**
