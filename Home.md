@@ -20,14 +20,12 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 - [Monolog plugin](https://github.com/jadb/cakephp-monolog) - Use the comprehensive logger capabilities of Monolog.
 
 **Authentication and Authorization:**
-- [Authorize plugin](https://github.com/FriendsOfCake/Authorize) - Authorize classes for AuthComponent.
 - [GoogleAuthenticate plugin](https://github.com/ceeram/GoogleAuthenticate) - Containing Google 2 step authenticate class for AuthComponent.
 - [Sanction plugin](https://github.com/josegonzalez/cakephp-sanction) - Centralize all of those permissions in a single file.
 
 **Caching:**
 - [AutoCache plugin](https://github.com/ndejong/CakephpAutocachePlugin) - A plugin that makes query caching easy.
 - [Cacher plugin](https://github.com/jeremyharris/cacher) - A plugin that caches query results.
-- [UrlCache plugin](https://github.com/dereuromark/url_cache) - Automatically cache the results of calls to Router.
 
 **CMS and applications built on CakePHP:**
 - [Croogo](https://github.com/croogo/croogo) - Open source content management system.
@@ -47,7 +45,7 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 - [Postmark plugin](https://github.com/maurymmarques/postmark-cakephp) - Makes email delivery using Postmark.
 
 **Filtering and Validation:**
-- [Tidy plugin](https://github.com/cikorka/CakePHP-HTML-Tidy-Plugin) - Validate and generate tidyed HTML output.
+- [Tidy plugin](https://github.com/cikorka/CakePHP-HTML-Tidy-Plugin) - Validate and generate tidied HTML output.
 
 **Geolocation:**
 - [Geocoder plugin](https://github.com/martinbean/cakephp-geocoding-plugin) - A lightweight geocoding plugin.
