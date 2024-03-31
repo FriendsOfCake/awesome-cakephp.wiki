@@ -2,6 +2,10 @@ Welcome to the awesome-cakephp wiki!
 
 ## Plugins waiting to be added
 
+**Almost finished in 5.x, please help**
+- https://github.com/dereuromark/cakephp-favorites
+- https://github.com/dereuromark/cakephp-comments
+
 **Templating**
 - https://github.com/ypnos-web/cakephp-datatables or https://github.com/allanmcarvalho/DataTables
 - https://github.com/paulredmond/chosen-cakephp/
@@ -47,9 +51,6 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 **Filtering and Validation:**
 - [Tidy plugin](https://github.com/cikorka/CakePHP-HTML-Tidy-Plugin) - Validate and generate tidied HTML output.
 
-**Geolocation:**
-- [Geocoder plugin](https://github.com/martinbean/cakephp-geocoding-plugin) - A lightweight geocoding plugin.
-
 **Markup:**
 - [Decoda plugin](https://github.com/milesj/decoda) - A lightweight bbcode parser plugin.
 - [Markdown plugin](https://github.com/chronon/CakePHP-Markdown-Plugin) - A Markdown parser plugin.
@@ -94,11 +95,9 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 - [Facebook plugin](https://github.com/webtechnick/CakePHP-Facebook-Plugin) - Facebook plugin.
 - [Favorite plugin](https://github.com/CakeDC/favorites) - Allows users to favor records.
 - [Feedback plugin](https://github.com/lecterror/cakephp-feedback-plugin) - Providing feedback.
-- [Like plugin](https://github.com/aschelch/cakephp-like-plugin) - Provides a feature similar to Facebook "Like".
 - [Twitter plugin](https://github.com/mishudark/CakePHP-2.x-Twitter-Plugin) - A library to interface with Twitter and its OAuth workflow.
 
 **Templating:**
-- [CakeFactory plugin](https://github.com/jameswatts/cake-factory) - A factory for the Cake Toolkit (CTK), which provides configurable objects.
 - [CML plugin](https://github.com/jameswatts/cake-markup-language) - Provides further abstraction of the View layer by replacing the procedural PHP code with an XML based markup.
 - [CTK plugin](https://github.com/jameswatts/cake-toolkit) - Allows views to be defined as a class.
 - [Mustache plugin](https://github.com/Dismounted/MustacheCake) - A Mustache plugin.
@@ -110,7 +109,4 @@ Use these plugins for inspiration or upgrade them so they can be added to the aw
 ## Other resources not yet upgraded from 2.x to 3.x
 
 **CakePHP Books and Articles:**
-- [CakePHP 2 Application Cookbook](http://www.packtpub.com/web-development/cakephp-2-application-cookbook) - CakePHP 2.x book by two core developers.
-- [Instant Starter](http://www.amazon.com/Instant-CakePHP-Starter-Robert-Henderson-ebook/dp/B00CITNQP2/) - CakePHP2.x book (not for total PHP beginners).
-- [Rapid Application Development with CakePHP 2](http://josediazgonzalez.com/cakephp-book/) - CakePHP 2.x book by CakePHP Core Developer @josegonzalez.
 - [Saving model data and security](http://www.dereuromark.de/2010/09/21/saving-model-data-and-security/) - Blog post with information on what to be careful about in 2.x when using CRUD forms and saving data.
