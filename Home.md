@@ -2,6 +2,9 @@ Welcome to the awesome-cakephp wiki!
 
 ## Plugins waiting to be added
 
+**MISC**
+- https://github.com/arodu/cakephp-tebo
+
 **Templating**
 - https://github.com/ypnos-web/cakephp-datatables or https://github.com/allanmcarvalho/DataTables
 - https://github.com/paulredmond/chosen-cakephp/
