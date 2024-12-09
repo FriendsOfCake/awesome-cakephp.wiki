@@ -1,6 +1,6 @@
 Welcome to the awesome-cakephp wiki!
 
-## Plugins waiting to be added
+## (New) Plugins waiting to be added
 
 **MISC**
 - https://github.com/arodu/cakephp-tebo
